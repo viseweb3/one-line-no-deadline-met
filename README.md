@@ -8,7 +8,7 @@ A program that writes one single-line joke giving an excuse for missing a deadli
 
 The entry line:
 
-> I treated the deadline like a gym membership — paid in full, showed up once, and pretended it didn't exist after that.
+> I treated the deadline like a gym membership — paid in full, showed up once, and pretended it didn't exist.
 
 ## Run it
 
